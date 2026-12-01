@@ -1,0 +1,23 @@
+# Environment & secrets
+.env
+**/.env
+*.env
+!**/.env.example
+
+# Python virtual environments & caches
+.venv/
+**/.venv/
+venv/
+**/venv/
+__pycache__/
+**/__pycache__/
+*.pyc
+**/*.pyc
+
+# Generated vector store caches
+pdf-ai-assistant/vector_store/*
+!pdf-ai-assistant/vector_store/.gitkeep
+
+# External cloned FreeLLMAPI repository (separate upstream repo & node_modules)
+freellmapi/
+**/node_modules/
